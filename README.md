@@ -1,1 +1,1 @@
-# kkk373993-afk-static-meta-feed
+static-meta-feed
